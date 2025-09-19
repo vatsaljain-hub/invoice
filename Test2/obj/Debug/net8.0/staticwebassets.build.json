@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "QH3qPbNHFpRhzpPXIM2V+OoEajbWr62FbWUws2vgWmw=",
+  "Source": "Test2",
+  "BasePath": "_content/Test2",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Test2\\wwwroot",
+      "Source": "Test2",
+      "ContentRoot": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\",
+      "BasePath": "_content/Test2",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\index.html",
+      "SourceId": "Test2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\",
+      "BasePath": "_content/Test2",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\script.js",
+      "SourceId": "Test2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\",
+      "BasePath": "_content/Test2",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\styles.css",
+      "SourceId": "Test2",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\vatsalj\\source\\repos\\Test2\\Test2\\wwwroot\\",
+      "BasePath": "_content/Test2",
+      "RelativePath": "styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    }
+  ]
+}
